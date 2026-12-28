@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Целевые программы и протоколы — Сергей Морозов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-box">
+        <div class="ava-sm">СМ</div>
+        <a href="index.html" class="brand">Сергей Морозов<small>Независимый дистрибьютор Coral Club</small></a>
+      </div>
+      <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="concept.html">Концепция здоровья</a>
+        <a href="test.html">Тесты здоровья</a>
+        <a href="programs.html" class="active">Целевые программы</a>
+        <a href="kids.html">Детское здоровье</a>
+        <a href="journal.html">Журнал и FAQ</a>
+        <a href="https://coral.club" target="_blank" class="btn">Клубная карта -20%</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Готовые протоколы и системные решения</h1>
+      <p style="opacity:0.9;">Синергетические комбинации нутрицевтиков для точечной поддержки систем организма.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <div class="grid-3">
+        <div class="card">
+          <img src="https://unsplash.com" alt="Детокс и очищение" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Базовый старт • Детокс</span>
+          <h3>Корал Детокс Плюс (Coral Detox Plus)</h3>
+          <p>Комплексный набор для естественного выведения водо- и жирорастворимых токсинов, защиты клеток и повышения жизненного тонуса. Включает Ассимилятор, H-500, Корал-Майн, Корал Лецитин, ПентаКан и Корал Люцерну.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Здоровый кишечник" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Пищеварение и ЖКТ</span>
+          <h3>Здоровый кишечник (Healthy Gut)</h3>
+          <p>Трёхэтапная 30-дневная программа для мягкого очищения ЖКТ, нормализации перистальтики, восстановления дружественной микрофлоры и укрепления иммунитета.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Поддержка сердца" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Сердце и сосуды</span>
+          <h3>КардиоПэк (CardioPack)</h3>
+          <p>Целевой набор для энергетического питания сердечной мышцы и эластичности сосудов: ПентаКан (калий), Коэнзим Q10, Таурин и Корал Магний.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Нервная система и антистресс" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Антистресс и сон</span>
+          <h3>Ментал Форс (Mental Force)</h3>
+          <p>Программа поддержки когнитивных функций, памяти, концентрации внимания и устойчивости нервной системы при высоких эмоциональных нагрузках.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Иммунитет" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Иммунная защита</span>
+          <h3>Иммунити Пэк (Immunity Pack)</h3>
+          <p>Комплекс витаминов и минералов для укрепления защитных сил организма в сезон простуд: липосомальные витамины C и D3, кора муравьиного дерева (По д’Арко), цинк и жир печени акулы.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Красота и молодость" style="width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:14px;">
+          <span class="tag">Красота и суставы</span>
+          <h3>Промарин Коллаген (Promarine Collagen)</h3>
+          <p>Морской гидролизованный коллаген в жидкой форме с высокой биодоступностью для упругости кожи, укрепления волос, ногтей и эластичности связок.</p>
+          <a href="https://coral.club" target="_blank" class="btn" style="margin-top:auto;">Смотреть состав со скидкой 20%</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me" target="_blank" class="float-tg">Задать вопрос в Telegram</a>
+
+  <div class="foot">
+    <div class="wrap">
+      <p>© 2026 Персональный консультант: Сергей Морозов. Нутрицевтики и БАД не являются лекарственными средствами.</p>
+    </div>
+  </div>
+
+</body>
+</html>

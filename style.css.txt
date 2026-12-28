@@ -1,0 +1,62 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+a { text-decoration: none; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+/* Шапка и меню */
+.topbar { background: #fff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 90; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; flex-wrap: wrap; gap: 12px; }
+.brand-box { display: flex; align-items: center; gap: 10px; }
+.ava-sm { width: 42px; height: 42px; border-radius: 50%; background: #0f766e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; object-fit: cover; }
+.brand { font-weight: 800; font-size: 17px; color: #0f172a; }
+.brand small { display: block; font-size: 12px; font-weight: 500; color: #64748b; }
+.menu { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; font-size: 14.5px; }
+.menu a { color: #334155; font-weight: 600; padding: 6px 4px; }
+.menu a:hover, .menu a.active { color: #0f766e; }
+
+/* Кнопки */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #0f766e; color: #fff !important; padding: 11px 22px; border-radius: 10px; font-weight: 600; border: none; cursor: pointer; font-size: 14.5px; }
+.btn:hover { background: #115e59; }
+.btn-gold { background: #f59e0b; color: #0f172a !important; }
+.btn-tg { background: #229ED9; }
+.btn-line { background: transparent; border: 2px solid #0f766e; color: #0f766e !important; }
+
+/* Блоки и карточки */
+.hero { background: linear-gradient(135deg, #0f766e 0%, #064e3b 100%); color: #fff; padding: 60px 0; }
+.hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; align-items: center; }
+.badge { display: inline-block; background: rgba(255,255,255,0.16); padding: 5px 14px; border-radius: 99px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+.hero h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin-bottom: 14px; }
+.page-head { background: #0f766e; color: #fff; padding: 44px 0; }
+.page-head h1 { font-size: clamp(24px, 3.5vw, 36px); margin-bottom: 8px; }
+.sec { padding: 56px 0; }
+.sec-alt { background: #fff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+.title { font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+.sub { color: #64748b; max-width: 680px; margin-bottom: 34px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+.card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+.sec-alt .card { background: #f8fafc; }
+.step-num { width: 38px; height: 38px; background: #ccfbf1; color: #0f766e; font-weight: 800; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.tag { display: inline-block; background: #dcfce7; color: #15803d; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; align-self: flex-start; }
+.card h3 { font-size: 19px; margin-bottom: 8px; }
+.card p { color: #64748b; font-size: 14.5px; margin-bottom: 14px; }
+
+/* Виджет шкал */
+.widget { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: 18px; padding: 24px; }
+.stat-row { margin-bottom: 16px; }
+.stat-head { display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+.bar-bg { height: 8px; background: rgba(255,255,255,0.2); border-radius: 99px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 99px; }
+
+/* Тест и формы */
+.test-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 20px; padding: 28px; max-width: 820px; margin: 0 auto; }
+.input { width: 100%; padding: 13px 16px; border: 1px solid #cbd5e1; border-radius: 12px; font-size: 15px; margin-bottom: 18px; }
+.q-row { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; margin-bottom: 8px; cursor: pointer; font-size: 14.5px; }
+.res-panel { display: none; margin-top: 22px; padding: 22px; background: #f0fdfa; border: 1px solid #5eead4; border-radius: 16px; }
+.res-panel.open { display: block; }
+
+/* Подвал и плавающая кнопка */
+.float-tg { position: fixed; right: 20px; bottom: 20px; background: #229ED9; color: #fff !important; padding: 12px 20px; border-radius: 99px; font-weight: 700; font-size: 14px; box-shadow: 0 8px 20px rgba(34,158,217,0.35); z-index: 99; }
+.foot { background: #0f172a; color: #94a3b8; padding: 40px 20px; font-size: 13.5px; margin-top: 40px; }
+.foot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-bottom: 24px; }
+.foot a { color: #cbd5e1; display: block; margin-bottom: 6px; }

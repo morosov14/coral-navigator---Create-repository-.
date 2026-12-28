@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Концепция здоровья — Сергей Морозов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-box">
+        <div class="ava-sm">СМ</div>
+        <a href="index.html" class="brand">Сергей Морозов<small>Независимый дистрибьютор Coral Club</small></a>
+      </div>
+      <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="concept.html" class="active">Концепция здоровья</a>
+        <a href="test.html">Тесты здоровья</a>
+        <a href="programs.html">Целевые программы</a>
+        <a href="kids.html">Детское здоровье</a>
+        <a href="journal.html">Журнал и FAQ</a>
+        <a href="https://coral.club" target="_blank" class="btn">Клубная карта -20%</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Концепция здоровья: 4 шага к обновлению организма</h1>
+      <p style="opacity:0.9;">Системный алгоритм заботы о каждой клетке: от правильной гидратации до глубокого клеточного питания.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <div class="grid-3">
+        <div class="card">
+          <img src="https://unsplash.com" alt="Гидратация" style="width:100%; height:190px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+          <div class="step-num">01</div>
+          <h3>Шаг 1. Напоить (Гидратация)</h3>
+          <p>Человек на 70% состоит из воды. Чтобы клетка получала кислород и питательные вещества, воде необходимы правильные физико-химические свойства: слабощелочной pH, отрицательный ОВП и природная минерализация (набор «Гидрамакс»).</p>
+          <a href="https://coral.club" target="_blank" class="btn btn-line" style="margin-top:auto;">Узнать о программе гидратации</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Очищение и детокс" style="width:100%; height:190px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+          <div class="step-num">02</div>
+          <h3>Шаг 2. Очистить (Детокс и ЖКТ)</h3>
+          <p>Накопление водо- и жирорастворимых токсинов замедляет обмен веществ и вызывает хроническую усталость. Мягкое поэтапное очищение («Корал Детокс Плюс», «Коло-Вада») освобождает кишечник, печень и почки без стресса.</p>
+          <a href="https://coral.club" target="_blank" class="btn btn-line" style="margin-top:auto;">Изучить программы детокса</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Клеточное питание" style="width:100%; height:190px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+          <div class="step-num">03</div>
+          <h3>Шаг 3. Накормить (Нутриенты)</h3>
+          <p>После очищения клетка готова усваивать строительный материал: 28 аминокислот, 15 минералов, 12 витаминов, 7 групп ферментов и 3 полиненасыщенные жирные кислоты («Нутрипэк», Омега-3, спирулина, коллаген).</p>
+          <a href="https://coral.club" target="_blank" class="btn btn-line" style="margin-top:auto;">Посмотреть клеточное питание</a>
+        </div>
+
+        <div class="card">
+          <img src="https://unsplash.com" alt="Защита иммунитета" style="width:100%; height:190px; object-fit:cover; border-radius:12px; margin-bottom:16px;">
+          <div class="step-num">04</div>
+          <h3>Шаг 4. Защитить (Иммунитет)</h3>
+          <p>Ежедневный стресс, экология и нагрузки создают окислительный стресс. Антиоксиданты (H-500), витамин D3, цинк и пробиотики укрепляют иммунный барьер и защищают клетки от преждевременного старения.</p>
+          <a href="https://coral.club" target="_blank" class="btn btn-line" style="margin-top:auto;">Программы защиты</a>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:44px; background:#fff; padding:32px; border-radius:18px; border:1px solid #e2e8f0;">
+        <h3 style="font-size:22px; margin-bottom:10px;">Не знаете, с какого шага начать именно вам?</h3>
+        <p style="color:#64748b; margin-bottom:20px;">Пройдите бесплатный экспресс-тест по 12 системам организма — я помогу составить индивидуальную программу.</p>
+        <a href="test.html" class="btn">Пройти тест 12 систем →</a>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me" target="_blank" class="float-tg">Задать вопрос в Telegram</a>
+
+  <div class="foot">
+    <div class="wrap">
+      <p>© 2026 Персональный консультант: Сергей Морозов. Нутрицевтики и БАД не являются лекарственными средствами.</p>
+    </div>
+  </div>
+
+</body>

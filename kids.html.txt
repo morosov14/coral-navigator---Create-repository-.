@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Детское здоровье и поддержка — Сергей Морозов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-box">
+        <div class="ava-sm">СМ</div>
+        <a href="index.html" class="brand">Сергей Морозов<small>Независимый дистрибьютор Coral Club</small></a>
+      </div>
+      <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="concept.html">Концепция здоровья</a>
+        <a href="test.html">Тесты здоровья</a>
+        <a href="programs.html">Целевые программы</a>
+        <a href="kids.html" class="active">Детское здоровье</a>
+        <a href="journal.html">Журнал и FAQ</a>
+        <a href="https://coral.club" target="_blank" class="btn">Клубная карта -20%</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Детское здоровье и защита в межсезонье</h1>
+      <p style="opacity:0.9;">Безопасная нутрицевтическая поддержка для садика, школы, активного роста и крепкого иммунитета.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">Иммунитет • Садик и школа</span>
+          <h3>Защита в межсезонье</h3>
+          <p>Комплекс для мягкой поддержки иммунной системы в период адаптации к детскому коллективу: молозиво (Колострум Плюс), витамин D3 в спрее и кора муравьиного дерева (По д’Арко).</p>
+          <a href="https://t.me." target="_blank" class="btn btn-tg" style="margin-top:auto;">Подобрать под возраст</a>
+        </div>
+
+        <div class="card">
+          <span class="tag">Комфорт ЖКТ • Бережный детокс</span>
+          <h3>Мягкое очищение и микрофлора</h3>
+          <p>Деликатная поддержка пищеварения ребёнка без агрессивных компонентов: растительные горечи (Лист чёрного ореха, Папайя) и дружественные пробиотики (Супер-Флора).</p>
+          <a href="https://t.me." target="_blank" class="btn btn-tg" style="margin-top:auto;">Подобрать под возраст</a>
+        </div>
+
+        <div class="card">
+          <span class="tag">Рост и учёба • Клеточное питание</span>
+          <h3>Умные нутриенты для энергии и внимания</h3>
+          <p>Вкусные и биодоступные нутриенты для развития мозга, зрения и концентрации: Омега-3 со вкусом апельсина, Ямми Витс, Корал Лецитин и Спирулина.</p>
+          <a href="https://coral.club" target="_blank" class="btn btn-line" style="margin-top:auto;">Оформить дисконт -20%</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me" target="_blank" class="float-tg">Задать вопрос в Telegram</a>
+
+  <div class="foot">
+    <div class="wrap">
+      <p>© 2026 Персональный консультант: Сергей Морозов. Нутрицевтики и БАД не являются лекарственными средствами.</p>
+    </div>
+  </div>
+
+</body>
+</html>

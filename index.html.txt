@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сергей Морозов | Интерактивный Навигатор Здоровья</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-box">
+        <div class="ava-sm">СМ</div>
+        <a href="index.html" class="brand">Сергей Морозов<small>Независимый дистрибьютор Coral Club</small></a>
+      </div>
+      <div class="menu">
+        <a href="index.html" class="active">Главная</a>
+        <a href="concept.html">Концепция здоровья</a>
+        <a href="test.html">Тесты здоровья</a>
+        <a href="programs.html">Целевые программы</a>
+        <a href="kids.html">Детское здоровье</a>
+        <a href="journal.html">Журнал и FAQ</a>
+        <a href="https://coral.club" target="_blank" class="btn">Клубная карта -20%</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Интерактивный Навигатор Здоровья</span>
+        <h1>Системное восстановление организма с помощью Концепции Здоровья</h1>
+        <p style="opacity:0.9; margin-bottom:24px;">Пошаговый алгоритм помогает воздействовать на первопричины дискомфорта, выявлять скрытые дефициты и выстраивать персональную карту поддержки.</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="test.html" class="btn btn-gold">Пройти экспресс-чекап</a>
+          <a href="concept.html" class="btn" style="background:rgba(255,255,255,0.16);">Изучить Концепцию</a>
+        </div>
+      </div>
+
+      <div class="widget">
+        <div style="font-size:13px; text-transform:uppercase; opacity:0.85; margin-bottom:14px;">Пример анализа состояния (12 систем)</div>
+        <div class="stat-row">
+          <div class="stat-head"><span>Нервная система</span><span style="color:#fca5a5;">Риск • 34%</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width:34%; background:#f87171;"></div></div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-head"><span>Пищеварение</span><span style="color:#fde047;">Внимание • 68%</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width:68%; background:#facc15;"></div></div>
+        </div>
+        <div class="stat-row" style="margin-bottom:20px;">
+          <div class="stat-head"><span>Сон и отдых</span><span style="color:#86efac;">Норма • 92%</span></div>
+          <div class="bar-bg"><div class="bar-fill" style="width:92%; background:#4ade80;"></div></div>
+        </div>
+        <a href="test.html" class="btn" style="width:100%; background:#fff; color:#0f766e !important;">Запустить тест для себя →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <h2 class="title">4 шага Концепции Здоровья</h2>
+      <p class="sub">Клетка обновляется каждый день. Правильная последовательность действий возвращает организму ресурс.</p>
+      <div class="grid-4">
+        <div class="card"><div class="step-num">01</div><h3>Напоить</h3><p>Биодоступная гидратация и восстановление водно-солевого баланса.</p><a href="concept.html" style="color:#0f766e; font-weight:700; margin-top:auto;">Подробнее →</a></div>
+        <div class="card"><div class="step-num">02</div><h3>Очистить</h3><p>Мягкий детокс и бережное выведение токсинов без стресса.</p><a href="concept.html" style="color:#0f766e; font-weight:700; margin-top:auto;">Подробнее →</a></div>
+        <div class="card"><div class="step-num">03</div><h3>Накормить</h3><p>Клеточное питание: витамины, минералы, аминокислоты и омега-3.</p><a href="concept.html" style="color:#0f766e; font-weight:700; margin-top:auto;">Подробнее →</a></div>
+        <div class="card"><div class="step-num">04</div><h3>Защитить</h3><p>Антиоксидантная защита и укрепление иммунных барьеров.</p><a href="concept.html" style="color:#0f766e; font-weight:700; margin-top:auto;">Подробнее →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec sec-alt">
+    <div class="wrap">
+      <h2 class="title">Популярные целевые программы</h2>
+      <p class="sub">Готовые комбинации нутрицевтиков для конкретных задач.</p>
+      <div class="grid-3">
+        <div class="card"><span class="tag">Зрение</span><h3>Программа поддержки зрения</h3><p>Защита сетчатки от экранов и снятие зрительного переутомления.</p><a href="programs.html" class="btn btn-line" style="margin-top:auto;">Открыть протоколы</a></div>
+        <div class="card"><span class="tag">ЖКТ и Печень</span><h3>Очищение и комфорт пищеварения</h3><p>Мягкая разгрузка печени, восстановление микрофлоры и лёгкость.</p><a href="programs.html" class="btn btn-line" style="margin-top:auto;">Открыть протоколы</a></div>
+        <div class="card"><span class="tag">Детям</span><h3>Детская поддержка в межсезонье</h3><p>Безопасное укрепление иммунитета для садика и школы.</p><a href="kids.html" class="btn btn-line" style="margin-top:auto;">Детские программы</a></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me" target="_blank" class="float-tg">Задать вопрос в Telegram</a>
+
+  <div class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><strong style="color:#fff;">Экосистема</strong><a href="concept.html">Концепция здоровья</a><a href="test.html">Тесты здоровья</a><a href="programs.html">Целевые программы</a><a href="kids.html">Детское здоровье</a></div>
+        <div><strong style="color:#fff;">База знаний</strong><a href="journal.html">Журнал здоровья</a><a href="journal.html#faq">Частые вопросы (FAQ)</a></div>
+        <div><strong style="color:#fff;">Консультант</strong><a href="https://t.me" target="_blank">Telegram: @ceperam</a><a href="https://coral.club" target="_blank">Оформить клубную карту -20%</a></div>
+      </div>
+      <p>© 2026 Персональный консультант: Сергей Морозов. Материалы носят ознакомительный характер и не являются лекарственными средствами.</p>
+    </div>
+  </div>
+
+</body>
+</html>

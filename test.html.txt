@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Экспресс-тест 12 систем — Сергей Морозов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand-box">
+        <div class="ava-sm">СМ</div>
+        <a href="index.html" class="brand">Сергей Морозов<small>Независимый дистрибьютор Coral Club</small></a>
+      </div>
+      <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="concept.html">Концепция здоровья</a>
+        <a href="test.html" class="active">Тесты здоровья</a>
+        <a href="programs.html">Целевые программы</a>
+        <a href="kids.html">Детское здоровье</a>
+        <a href="journal.html">Журнал и FAQ</a>
+        <a href="https://coral.club" target="_blank" class="btn">Клубная карта -20%</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Экспресс-тест по 12 системам организма</h1>
+      <p style="opacity:0.9;">Отметьте проявления, которые периодически замечаете у себя — система сформирует персональную Карту здоровья.</p>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="wrap">
+      <div class="test-card">
+        <input type="text" id="clientName" class="input" placeholder="Ваше имя (например, Анна)">
+        <div id="quizList"></div>
+        <button class="btn" style="width:100%; margin-top:16px; padding:15px;" onclick="buildReport()">Сформировать мою Карту здоровья</button>
+
+        <div class="res-panel" id="resPanel">
+          <h3 style="color:#115e59; margin-bottom:8px;">Ваша Карта здоровья готова!</h3>
+          <p id="resSummary" style="margin-bottom:10px;"></p>
+          <ul id="resUl" style="margin-left:20px; margin-bottom:18px; font-weight:600;"></ul>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a id="sendTgBtn" href="#" target="_blank" class="btn btn-tg">Отправить карту Сергею в Telegram</a>
+            <a href="https://coral.club" target="_blank" class="btn btn-line">Оформить клубную карту -20%</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://t.me" target="_blank" class="float-tg">Задать вопрос в Telegram</a>
+
+  <div class="foot">
+    <div class="wrap">
+      <p>© 2026 Персональный консультант: Сергей Морозов. Нутрицевтики и БАД не являются лекарственными средствами.</p>
+    </div>
+  </div>
+
+  <script>
+    const SYSTEMS_12 = [
+      { name: '1. Центральная нервная система', desc: 'Тревожность, раздражительность, поверхностный или прерывистый сон' },
+      { name: '2. Органы дыхания', desc: 'Частые затяжные насморки, кашель, одышка при быстрой ходьбе' },
+      { name: '3. Сердечно-сосудистая система', desc: 'Перепады давления, метеозависимость, холодные руки и ноги' },
+      { name: '4. Пищеварительная система (ЖКТ)', desc: 'Тяжесть после еды, вздутие, изжога или нестабильный стул' },
+      { name: '5. Мочевыделительная система', desc: 'Утренняя отёчность лица или ног, малое потребление чистой воды' },
+      { name: '6. Репродуктивная система', desc: 'Снижение жизненного тонуса, гормональный дисбаланс' },
+      { name: '7. Эндокринная система', desc: 'Сонливость днём, резкая тяга к сладкому, колебания веса' },
+      { name: '8. Костно-мышечная система', desc: 'Хруст, скованность или дискомфорт в суставах и спине' },
+      { name: '9. Лимфатическая система', desc: 'Застой жидкости, ощущение «тяжёлой головы» по утрам' },
+      { name: '10. Иммунная система', desc: 'Частые сезонные простуды (более 2–3 раз в год)' },
+      { name: '11. Периферическая нервная система', desc: 'Онемение пальцев, мышечные спазмы или судороги' },
+      { name: '12. Покровная система (кожа, волосы)', desc: 'Сухость кожи, ломкость ногтей или выпадение волос' }
+    ];
+
+    const quizList = document.getElementById('quizList');
+    SYSTEMS_12.forEach(s => {
+      const row = document.createElement('label');
+      row.className = 'q-row';
+      row.innerHTML = `<input type="checkbox" value="${s.name}" style="width:18px; height:18px; accent-color:#0f766e;"> <span><strong>${s.name}:</strong> ${s.desc}</span>`;
+      quizList.appendChild(row);
+    });
+
+    function buildReport() {
+      const name = document.getElementById('clientName').value.trim() || 'Гость';
+      const checked = Array.from(document.querySelectorAll('#quizList input:checked')).map(c => c.value);
+      const ul = document.getElementById('resUl');
+      ul.innerHTML = '';
+
+      let msg = `Здравствуйте, Сергей! Я прошёл(ла) экспресс-тест 12 систем на сайте.\nИмя: ${name}\n`;
+      if (checked.length === 0) {
+        document.getElementById('resSummary').textContent = name + ', отличные показатели! Подойдёт базовая программа гидратации и поддержания энергии.';
+        msg += 'Результат: Базовая профилактика.';
+      } else {
+        document.getElementById('resSummary').textContent = name + ', выявлены приоритетные системы для поддержки (' + checked.length + ' из 12):';
+        checked.forEach(item => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          ul.appendChild(li);
+        });
+        msg += 'Приоритетные системы:\n- ' + checked.join('\n- ');
+      }
+      msg += '\nПодскажите, с чего лучше начать?';
+      document.getElementById('sendTgBtn').href = 'https://t.me' + encodeURIComponent(msg);
+      document.getElementById('resPanel').classList.add('open');
+    }
+  </script>
+</body>
+</html>
